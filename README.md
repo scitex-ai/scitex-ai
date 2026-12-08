@@ -39,6 +39,4 @@ repository itself, it is not asserted.
 
 ---
 
-<sub>Every link on this page returned HTTP 200 on 2026-09-17. The logo is not
-copied into this repository: it is referenced from
-[`scitex-ai/.github/profile/assets/scitex-logo.png`](https://github.com/scitex-ai/.github/blob/main/profile/assets/scitex-logo.png).</sub>
+<sub>The SciTeX icon is hosted in the [organization profile assets](https://github.com/scitex-ai/.github/blob/main/profile/assets/scitex-icon.png).</sub>
