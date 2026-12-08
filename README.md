@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://scitex.ai"><img src="https://raw.githubusercontent.com/scitex-ai/.github/main/profile/assets/scitex-logo.png" alt="SciTeX" width="300"></a>
+  <a href="https://scitex.ai"><img src="https://raw.githubusercontent.com/scitex-ai/.github/main/profile/assets/scitex-icon.png" alt="SciTeX" width="80"></a>
 </p>
 
 ## This repository is not the SciTeX profile page
